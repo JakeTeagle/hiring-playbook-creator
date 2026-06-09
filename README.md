@@ -1,54 +1,76 @@
 # Hiring Playbook Creator
 
-A Claude skill that takes the transcript from a hiring kick-off meeting and automatically builds a full hiring playbook in Notion — including a job description, interview process, sourcing strategy, and role pitch.
+A skill for Claude that turns your hiring kick-off meeting into a complete Notion playbook — automatically.
+
+Once installed, just tell Claude: **"Create a hiring playbook for the [Job Title] role"** and it will do the rest.
 
 ---
 
-## What it does
+## What you get
 
-Give Claude the transcript from your kick-off call (fetched automatically from Granola, or pasted in manually), and it will create a complete set of Notion pages:
+Claude will build a set of Notion pages for every new hire, including:
 
-| Page | What's inside |
-|---|---|
-| **Parent Playbook** | Summary of the full hiring plan |
-| **Job Description** | Formatted JD in V7's house style |
-| **Kick Off Notes** | Transcript grouped by theme + raw notes |
-| **Role Pitch** | Structured pitch to use with candidates |
-| **Interview Process** | All interview stages with questions and good/bad/excellent answer guides |
-| **Sourcing** | Boolean searches, target companies, job titles, LinkedIn messages, and email sequences |
+- **Job Description** — formatted and ready to post
+- **Kick Off Notes** — your meeting transcript organised by theme
+- **Role Pitch** — a structured script to pitch the role to candidates
+- **Interview Process** — every interview stage, with questions and a guide on what good, bad, and excellent answers look like
+- **Sourcing Guide** — where to find candidates, what to search for, and LinkedIn + email message templates
+
+---
+
+## Before you start
+
+You'll need:
+
+- [Claude Desktop](https://claude.ai/download) installed on your computer
+- A **Granola** account (so Claude can pull your meeting transcript automatically)
+- Access to the **V7 Notion workspace**
+
+---
+
+## How to install
+
+**Step 1** — Download the skill file
+
+Click the green **Code** button at the top of this page → **Download ZIP** → Unzip it
+
+**Step 2** — Open Claude Desktop
+
+**Step 3** — Add the skill
+
+- Click your profile picture or settings in Claude Desktop
+- Find the **Skills** section
+- Click **Add Skill** or **Import**
+- Select the `SKILL.md` file you just downloaded
+
+That's it. The skill is now ready to use.
 
 ---
 
 ## How to use it
 
-1. Run your hiring kick-off meeting and make sure it's recorded in **Granola**
-2. Open **Claude Desktop** with this skill installed
-3. Say something like: *"Create a hiring playbook for the [Job Title] role"*
-4. Claude will fetch the Granola transcript and build the full Notion playbook automatically
+1. Make sure your hiring kick-off meeting was recorded in **Granola**
+2. Open a new chat in Claude Desktop
+3. Type something like:
 
-If the transcript isn't in Granola, you can paste it in directly when prompted.
+   > *"Create a hiring playbook for the Senior Account Executive role"*
 
----
+4. Claude will find the transcript in Granola and build the full playbook in Notion
 
-## Requirements
-
-- [Claude Desktop](https://claude.ai/download) with this skill installed
-- Access to **Granola** (for automatic transcript fetching)
-- Access to the **V7 Notion workspace** (the playbook is saved to the JDs & Hiring Playbooks page)
+> **Don't have a Granola transcript?** No problem — just paste the meeting notes or transcript text into the chat and Claude will work from that instead.
 
 ---
 
-## Installing the skill
+## Where does the playbook get saved?
 
-1. Download `SKILL.md` from this repo
-2. In Claude Desktop, go to **Skills** and import the file
-3. The skill will appear as **Hiring Playbook Creator**
+It's saved in Notion under:
+
+📁 **JDs & Hiring Playbooks** → inside the relevant section (GTM, Operations, or Engineering & Product)
+
+Each playbook is named: `Job Title - Hiring Playbook - Year`
 
 ---
 
-## What gets created in Notion
+## Need help?
 
-The playbook is saved under:
-**JDs & Hiring Playbooks → GTM / Operations / Engineering & Product** (whichever is relevant)
-
-Each playbook is titled: `{Job Title} - Hiring Playbook - {Year}`
+Open an issue on this GitHub page and describe what went wrong — include any error messages you see.
