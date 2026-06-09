@@ -9,7 +9,7 @@ description: "generates a hiring playbook from Granola transcript and then formu
 
 This Skill will create a set of Notion Pages and outline a hiring plan, along with all the details needed to succeed in hiring someone.
 
-The parent page should be added to https://www.notion.so/v7labs/JDs-Hiring-Playbooks-77f68ccf68364c1f90b926c360e8cd28?source=copy_link, 
+The parent page should be added to [insert the link to your notion page that holds your hiring playbooks], 
 
 Take the transcript from the kick-off meeting. You should fetch this from Granola. If you cannot fetch this from Granola, ask me for the transcript text. 
 
